@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeMaster Academy</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7ff;
+    transition:0.5s;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#4f46e5;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+#themeBtn{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 8%;
+    gap:50px;
+}
+
+.left{
+    flex:1;
+}
+
+.left h1{
+    font-size:60px;
+    color:#4f46e5;
+    margin-bottom:20px;
+}
+
+.left p{
+    font-size:20px;
+    line-height:1.8;
+    color:#555;
+}
+
+.btns{
+    margin-top:30px;
+}
+
+.btn{
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    margin-right:10px;
+}
+
+.join{
+    background:#4f46e5;
+    color:white;
+}
+
+.demo{
+    background:white;
+    border:2px solid #4f46e5;
+    color:#4f46e5;
+}
+.right{
+    flex:1;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#4f46e5;
+    margin-bottom:10px;
+}
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    margin-bottom:50px;
+    text-align:center;
+}
+
+.stats h2{
+    color:#4f46e5;
+}
+.contact{
+    width:90%;
+    max-width:500px;
+    margin:50px auto;
+}
+
+.contact h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#4f46e5;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.submit{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#4f46e5;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+.dark{
+    background:#111827;
+    color:white;
+}
+
+.dark nav{
+    background:#1f2937;
+}
+
+.dark .card{
+    background:#1f2937;
+    color:white;
+}
+
+.dark .left p{
+    color:#ddd;
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<div class="logo">Web development</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Course</a></li>
+<li><a href="#">Projects</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+<button id="themeBtn">🌙</button>
+
+</nav>
+
+<section class="hero">
+
+<div class="left">
+
+<h1 id="heading">
+Become a Full Stack Web Developer
+</h1>
+
+<p>
+Web Development HTML, CSS, JavaScript, React, Node.js and MongoDB through practical projects and hands-on learning.
+</p>
+
+<div class="btns">
+
+<button class="btn join" id="joinBtn">
+Join Now
+</button>
+
+<button class="btn demo" onclick="openPDF()">
+Watch Demo
+</button>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="card">
+<h3>HTML & CSS</h3>
+<p>Create beautiful websites</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Build interactive applications</p>
+</div>
+
+<div class="card">
+<h3>React JS</h3>
+<p>Modern frontend framework</p>
+</div>
+
+<div class="card">
+<h3>Node JS</h3>
+<p>Backend development</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div>
+<h2>5000+</h2>
+<p>Students</p>
+</div>
+
+<div>
+<h2>50+</h2>
+<p>Projects</p>
+</div>
+
+<div>
+<h2>4.9★</h2>
+<p>Rating</p>
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<form id="contactForm">
+
+<input type="text" id="name" placeholder="Enter Name">
+
+<input type="email" id="email" placeholder="Enter Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button class="submit">Submit</button>
+
+</form>
+
+</section>
+
+<footer>
+© 2026 Web Development | All Rights Reserved
+</footer>
+
+<script>
+   function openPDF() {
+    window.open("demo.pdf", "_blank");
+}
+document.getElementById("joinBtn")
+.addEventListener("click",function(){
+
+document.getElementById("heading").innerHTML =
+"Welcome Future Developer 🚀";
+
+alert("Registration Successful!");
+
+});
+
+document.getElementById("themeBtn")
+.addEventListener("click",function(){
+
+document.body.classList.toggle("dark");
+
+});
+
+document.getElementById("contactForm")
+.addEventListener("submit",function(e){
+
+let name =
+document.getElementById("name").value;
+
+let email =
+document.getElementById("email").value;
+
+if(name==="" || email===""){
+
+e.preventDefault();
+
+alert("Please fill all fields");
+
+}
+
+});
+
+</script>
+
+</body>
+</html> 
